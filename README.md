@@ -1,2 +1,2 @@
-# Ay-enur-TEK-N-GIS-Final-Project
+# Aysenur-TEKIN-GIS-Final-Project
 GIS Course Final Project
